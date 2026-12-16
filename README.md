@@ -22,11 +22,5 @@ Hola, soy Miguel, estudiante de Análisis y Desarrollo de Software en el SENA. T
 ## Lo que llevo en la chiva
 
 <p align="center"><img src="./assets/chiva.svg" width="100%" align="top" alt="Una chiva cargada con cajas: Python, Django, PySide6, JavaScript, PHP, Laravel, TypeScript, React Native, C#, .NET, MySQL y Supabase."></p>
-
-## Un año de commits y una serpiente con hambre
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MASCpinguin/MASCpinguin/output/github-snake-dark.svg">
    
 </p>
