@@ -28,6 +28,5 @@ Hola, soy Miguel, estudiante de Análisis y Desarrollo de Software en el SENA. T
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MASCpinguin/MASCpinguin/output/github-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/MASCpinguin/MASCpinguin/output/github-snake.svg" width="100%" alt="Una serpiente recorre y se come mi gráfico de contribuciones">
-  </picture>
+   
 </p>
