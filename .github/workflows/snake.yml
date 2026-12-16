@@ -2,8 +2,8 @@ name: Generar animación snake
 
 on:
   schedule:
-    - cron: "0 */12 * * *"   # cada 12 horas
-  workflow_dispatch:          # botón para ejecutarlo a mano
+    - cron: "17 10 * * *"   # una vez al día, 5:17 a. m. en Colombia
+  workflow_dispatch:        # botón para ejecutarlo a mano
   push:
     branches: [main]
 
@@ -15,13 +15,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      # svg-only no usa Docker: no depende de descargar la imagen de Docker Hub
       - name: Generar SVG de la serpiente
-        uses: Platane/snk@v3
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#D4A574
+            dist/github-snake.svg?color_snake=#17a5a0&color_dots=#ebedf0,#ffd257,#ff9cc0,#ff4f8b,#8a2470
+            dist/github-snake-dark.svg?color_snake=#2fd6cf&color_dots=#21262d,#6b1f55,#b02f78,#ff4f8b,#ffd257
 
       - name: Publicar en la rama output
         uses: crazy-max/ghaction-github-pages@v4
