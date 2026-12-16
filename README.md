@@ -1,128 +1,33 @@
-<!-- ═══════════════ BANNER ═══════════════ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3b3f5c,100:D4A574&height=220&section=header&text=Miguel%20Sevillano&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Analista%20y%20Desarrollador%20de%20Software%20%F0%9F%90%A7&descAlignY=58&descSize=18" width="100%"/>
-</p>
+<p align="center"><img src="./assets/rockola-portada.svg" width="100%" align="top" alt="Una rockola de neón. Miguel Sevillano, desarrollador de software en Cali."><a href="https://github.com/MASCpinguin/FoodPass_Desktop"><img src="./assets/a1-foodpass.svg" width="100%" align="top" alt="A1. FoodPass: canjes con QR, incluso sin conexión. Python, PySide6."></a><a href="https://github.com/MASCpinguin/miguel-maria-correspondencia"><img src="./assets/a2-correspondencia.svg" width="100%" align="top" alt="A2. Correspondencia: cartas que llegan al instante. JavaScript, Supabase."></a><a href="https://github.com/MASCpinguin/ComponentesSiteOk"><img src="./assets/a3-siteok.svg" width="100%" align="top" alt="A3. SiteOk: pantallas móviles de un monitor web. TypeScript, React Native."></a><a href="https://github.com/MASCpinguin/ApiServiciosmedicos"><img src="./assets/a4-servicios-medicos.svg" width="100%" align="top" alt="A4. Servicios médicos: API en .NET y página web. C#, Laravel, MySQL."></a><a href="https://github.com/MASCpinguin/Puesto-de-salud"><img src="./assets/a5-puesto-de-salud.svg" width="100%" align="top" alt="A5. Puesto de salud: pruebas de laboratorio y su cobro. Python, Django."></a><a href="https://github.com/MASCpinguin/ApiExample"><img src="./assets/b1-api-example.svg" width="50%" align="top" alt="B1. Api Example: ejemplo de API. PHP, Laravel."></a><a href="https://github.com/MASCpinguin/PythonDjangoProject"><img src="./assets/b2-django-project.svg" width="50%" align="top" alt="B2. Django Project: base de un proyecto web. Python, Django."></a><a href="mailto:0720miguelangelsevillanocortes@gmail.com"><img src="./assets/rockola-moneda.svg" width="100%" align="top" alt="Pide la próxima canción: busco práctica desde el 30 de enero de 2027."></a></p>
 
-<!-- ═══════════════ TEXTO ANIMADO ═══════════════ -->
-<p align="center">
-  <a href="https://github.com/MASCpinguin">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=D4A574&center=true&vCenter=true&width=650&lines=%C2%A1Hola!+Soy+Miguel+%F0%9F%91%8B;Aprendiz+ADSO+en+el+SENA+%E2%80%94+Cali%2C+Colombia;Python+%2B+Django+%7C+TypeScript+%7C+PHP+%7C+C%23;Construyendo+un+ODS+con+Django+%2B+PostgreSQL+%2B+Docker;Siempre+aprendiendo+algo+nuevo+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
-</p>
+Hola, soy Miguel, estudiante de Análisis y Desarrollo de Software en el SENA. Toca una canción de la rockola para abrir su código.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MASCpinguin&label=Visitas&color=D4A574&style=flat-square" alt="Visitas"/>
-  <img src="https://img.shields.io/github/followers/MASCpinguin?label=Seguidores&style=flat-square&color=D4A574&logo=github" alt="Seguidores"/>
-  <img src="https://img.shields.io/badge/Cali-Colombia-D4A574?style=flat-square&logo=googlemaps&logoColor=white" alt="Ubicación"/>
-</p>
-
----
-
-## 🐧 Sobre mí
-
-```python
-class MiguelSevillano:
-    def __init__(self):
-        self.alias      = "MASCpinguin"
-        self.ubicacion  = "Cali, Colombia 🇨🇴"
-        self.formacion  = {
-            "actual":   "Tecnólogo en Análisis y Desarrollo de Software — SENA (CEAI)",
-            "anterior": "Técnico en Sistemas — SENA (2023–2024)",
-        }
-        self.enfoque    = ["Arquitectura de software", "Backend", "Bases de datos"]
-        self.buscando   = "Etapa productiva (práctica) 💼"
-
-    def proyecto_actual(self):
-        return "ODS — Operational Data Store que procesa CSV con Django + PostgreSQL + Docker"
-
-    def dato_curioso(self):
-        return "Mi avatar es un pingüino pixelado 🐧"
-```
-
----
-
-## 🛠️ Tecnologías
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,django,ts,js,html,css,php,laravel,cs,dotnet,mysql,postgres,mongodb,supabase,docker,git,github,vscode,netlify,linux&perline=10&theme=dark" />
-  </a>
-</p>
-
----
-
-## 🚀 Proyectos destacados
-
-<p align="center">
-  <a href="https://github.com/MASCpinguin/ComponentesSiteOk">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MASCpinguin&repo=ComponentesSiteOk&theme=tokyonight&hide_border=true&title_color=D4A574&icon_color=D4A574" />
-  </a>
-  <a href="https://github.com/MASCpinguin/PythonDjangoProject">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MASCpinguin&repo=PythonDjangoProject&theme=tokyonight&hide_border=true&title_color=D4A574&icon_color=D4A574" />
-  </a>
-  <a href="https://github.com/MASCpinguin/ApiServiciosmedicos">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MASCpinguin&repo=ApiServiciosmedicos&theme=tokyonight&hide_border=true&title_color=D4A574&icon_color=D4A574" />
-  </a>
-  <a href="https://github.com/MASCpinguin/Puesto-de-salud">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=MASCpinguin&repo=Puesto-de-salud&theme=tokyonight&hide_border=true&title_color=D4A574&icon_color=D4A574" />
-  </a>
-</p>
+**Busco práctica (etapa productiva) desde el 30 de enero de 2027.** Escríbeme a [0720miguelangelsevillanocortes@gmail.com](mailto:0720miguelangelsevillanocortes@gmail.com).
 
 <details>
-<summary><b>📂 Ver más detalles de los proyectos</b></summary>
-<br>
+<summary>Ver la lista de canciones en texto</summary>
 
-| Proyecto | Descripción | Stack |
-|---|---|---|
-| 🌐 **SiteOk** | Sistema de monitoreo web: autenticación, monitoreo, notificaciones y dashboard | TypeScript |
-| 🗄️ **ODS** | Operational Data Store que recibe CSV genéricos y gestiona su ciclo de vida | Django · PostgreSQL · Docker |
-| 🏥 **Servicios Médicos** | API y frontend para gestión de servicios médicos | C# · Laravel (Blade) |
-| 🐍 **Python Django Project** | Proyectos y talleres de Django (ORM, CRUD, vistas basadas en funciones) | Python · Django |
+| | Proyecto | Qué hace | Con qué |
+|---|---|---|---|
+| A1 | [FoodPass](https://github.com/MASCpinguin/FoodPass_Desktop) | App de escritorio para canjear el apoyo de alimentación de los aprendices. Si se cae la conexión, sigue canjeando y envía todo después. | Python, PySide6 |
+| A2 | [Correspondencia](https://github.com/MASCpinguin/miguel-maria-correspondencia) | Un buzón para que dos personas se escriban cartas que llegan al instante. | JavaScript, Supabase |
+| A3 | [SiteOk](https://github.com/MASCpinguin/ComponentesSiteOk) | Componentes móviles de un sistema que monitorea sitios web. | TypeScript, React Native |
+| A4 | Servicios médicos: [API](https://github.com/MASCpinguin/ApiServiciosmedicos) y [web](https://github.com/MASCpinguin/serviciosMd) | Gestión de servicios y autorizaciones médicas. | C#, .NET, Laravel, MySQL |
+| A5 | [Puesto de salud](https://github.com/MASCpinguin/Puesto-de-salud) | Registra pruebas de laboratorio, calcula el cobro y saca el informe por puesto. | Python, Django |
+| B1 | [Api Example](https://github.com/MASCpinguin/ApiExample) | Ejemplo de API. | PHP, Laravel |
+| B2 | [Django Project](https://github.com/MASCpinguin/PythonDjangoProject) | Base de un proyecto web. | Python, Django |
 
 </details>
 
----
+## Lo que llevo en la chiva
 
-## 📊 Estadísticas
+<p align="center"><img src="./assets/chiva.svg" width="100%" align="top" alt="Una chiva cargada con cajas: Python, Django, PySide6, JavaScript, PHP, Laravel, TypeScript, React Native, C#, .NET, MySQL y Supabase."></p>
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MASCpinguin&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&title_color=D4A574&icon_color=D4A574&locale=es" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MASCpinguin&layout=compact&theme=tokyonight&hide_border=true&title_color=D4A574&locale=es&langs_count=8" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=MASCpinguin&theme=tokyonight&hide_border=true&ring=D4A574&fire=D4A574&currStreakLabel=D4A574&locale=es" />
-</p>
-
-<details>
-<summary><b>📈 Ver gráfico de actividad</b></summary>
-<br>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MASCpinguin&theme=tokyo-night&hide_border=true&color=D4A574&line=D4A574&point=ffffff&area=true" width="100%"/>
-</p>
-</details>
-
----
-
-## 🐍 Mis contribuciones (devoradas por una serpiente)
+## Un año de commits y una serpiente con hambre
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MASCpinguin/MASCpinguin/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MASCpinguin/MASCpinguin/output/github-snake.svg" />
-    <img alt="Animación snake" src="https://raw.githubusercontent.com/MASCpinguin/MASCpinguin/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MASCpinguin/MASCpinguin/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/MASCpinguin/MASCpinguin/output/github-snake.svg" width="100%" alt="Una serpiente recorre y se come mi gráfico de contribuciones">
   </picture>
-</p>
-
----
-
-## 🤝 Conectemos
-
-<p align="center">
-  <a href="https://github.com/MASCpinguin"><img src="https://img.shields.io/badge/GitHub-MASCpinguin-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="mailto:0720miguelangelsevillanocortes@gmail.com"><img src="https://img.shields.io/badge/Gmail-Escr%C3%ADbeme-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4A574,50:3b3f5c,100:1a1b27&height=120&section=footer" width="100%"/>
 </p>
