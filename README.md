@@ -23,4 +23,4 @@ Hola, soy Miguel, estudiante de Análisis y Desarrollo de Software en el SENA. T
 
 <p align="center"><img src="./assets/chiva.svg" width="100%" align="top" alt="Una chiva cargada con cajas: Python, Django, PySide6, JavaScript, PHP, Laravel, TypeScript, React Native, C#, .NET, MySQL y Supabase."></p>
    
-</p>
+
